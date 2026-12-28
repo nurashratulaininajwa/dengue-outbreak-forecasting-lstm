@@ -1,5 +1,7 @@
 # Part B: Requirements
 
+These functional and non-functional requirements define the end-to-end data ingestion, preprocessing, Multivariate LSTM modeling, and evaluation pipeline for weekly dengue outbreak forecasting in Malaysia.
+
 ## B1. Functional Requirements (FRs)
 
 | ID | Requirement | Testability Criterion |
