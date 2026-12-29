@@ -1,5 +1,7 @@
 # User Stories and Acceptance Criteria
 
+Each user story below maps directly to one or more functional requirements (`FR1`–`FR5`) to ensure every user goal has verifiable acceptance criteria.
+
 ### US1: Automated Multivariate Data Preparation (Linked to FR1, FR2)
 **As an** epidemiological data analyst, **I want** weekly dengue cases automatically merged and cleaned with weather and satellite NDVI data, **so that** I can prepare reliable multivariate time-series inputs.
 * **Acceptance Criterion 1:** The merged dataset contains aligned columns (`week`, `state`, `new_cases`, `tavg`, `precip`, `rhum`, `ndvi`, `lst`) across all Malaysian states.
