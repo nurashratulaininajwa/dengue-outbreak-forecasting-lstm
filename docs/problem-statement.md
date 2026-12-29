@@ -4,7 +4,7 @@
 Malaysian public health authorities and communities face endemic dengue outbreaks that strain healthcare services and cost an estimated RM196 million annually (RM7.14 per person). Current forecasting approaches that rely on classical statistical analysis and manual monitoring fail to model the complex, non-linear lag relationships between dengue transmission and environmental factors like temperature, rainfall, humidity, and vegetation. Because dengue outbreaks fluctuate rapidly with changing weather patterns, the inability to predict weekly case counts limits the effectiveness of vector control operations.
 
 ## Evidence & Context
-Dengue has been endemic in Malaysia since the early 1970s, with transmission strongly linked to *Aedes aegypti* breeding cycles driven by warm temperatures, rainfall, relative humidity above 60%, and vegetation density (NDVI). Classical linear models such as ARIMA struggle to capture these multivariate, non-linear dynamics across weekly epidemiological timelines.
+Dengue has been endemic in Malaysia since the early 1970s, with transmission strongly linked to *Aedes aegypti* breeding cycles driven by warm temperatures, rainfall, relative humidity above 60%, and vegetation density (NDVI). Classical linear models such as ARIMA struggle to capture these multivariate, non-linear dynamics across weekly epidemiological timelines. Weekly confirmed case counts reported through Malaysia's Ministry of Health (`iDengue`) surveillance portal provide the historical epidemiological baseline for modeling state-level outbreak trends.
 
 ## Users and Stakeholders
 * **Primary Users:** Public health officers, vector control planners (Ministry of Health Malaysia), and epidemiological data analysts.
